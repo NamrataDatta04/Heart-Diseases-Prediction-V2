@@ -33,4 +33,4 @@ Only **77 of 509 records (15%) are healthy**. A model that always predicts "unhe
 
 ---
 
-**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/namratadatta/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
+**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
