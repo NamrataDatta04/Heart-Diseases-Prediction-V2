@@ -1,10 +1,12 @@
 # Heart Disease Prediction from ECG Features
 
+> **Upgraded version (v2).** A refreshed edition of my earlier project, with clearer documentation, a business-focused write-up and tidied files.
+
 **A machine learning classifier that separates healthy and unhealthy patients using features from the PTB Diagnostic ECG Database, with careful handling of a heavily imbalanced dataset.**
 
 ![Python](https://img.shields.io/badge/Python-scikit--learn-3776AB) ![Imbalanced](https://img.shields.io/badge/imbalanced--learn-ADASYN-555)
 
-![Dashboard screenshot](https://github.com/NamrataDatta04/Heart-Diseases-Prediction/assets/87001240/616d62c5-945a-4420-8261-62097a629a70)
+![Dashboard screenshot](https://github.com/NamrataDatta04/Heart-Diseases-Prediction-V2/assets/87001240/616d62c5-945a-4420-8261-62097a629a70)
 
 ## The problem
 Only **77 of 509 records (15%) are healthy**. A model that always predicts "unhealthy" would score 85% accuracy and be useless. The goal is a model that actually finds the minority class.
